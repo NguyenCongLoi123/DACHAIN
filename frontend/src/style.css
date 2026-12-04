@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #C4A46C;
+  --primary-hover: #A9864E;
+  --primary-light: #E4D4B2;
+  --secondary-color: #F1F0EC;
+  --tertiary-color: #DDDAD1;
+  --neutral-dark: #171716;
+  --neutral-light: #E8E5DC;
+  --accent-mint: #C4A46C;
+  --text-muted: #77756F;
+  --surface-border: rgba(23, 23, 22, 0.13);
+  --white: #FAF9F6;
+  
+  --font-heading: 'DM Sans', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+
+  font-family: var(--font-body);
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: var(--neutral-dark);
+  background-color: var(--secondary-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+  background: var(--secondary-color);
+  color: var(--neutral-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  color: #171716;
+  background: var(--primary-color);
+}
+
+a {
+  font-weight: 500;
+  color: var(--neutral-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+#app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* Base button and card utilities conforming to theme */
+.btn {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.8rem 1.8rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: #171716;
+  box-shadow: none;
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--neutral-dark);
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary-color);
+  color: #171716;
+  transform: translateY(-1px);
+}
+
+.btn-primary-theme {
+  border: 1px solid var(--primary-color) !important;
+  border-radius: 999px !important;
+  background: var(--primary-color) !important;
+  box-shadow: none !important;
+  color: #171716 !important;
+  font-family: var(--font-heading) !important;
+  font-weight: 600 !important;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease !important;
+}
+
+.btn-primary-theme:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: var(--primary-hover) !important;
+  color: #fff !important;
+}
+
+.btn-primary-theme:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary-hover);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.035em;
+}
+
+.card,
+.auth-card,
+.login-card-container,
+.admin-page-card,
+.content-card,
+.stat-card,
+.data-card,
+.setting-sidebar,
+.tab-content,
+.modal-content {
+  border: 1px solid var(--surface-border) !important;
+  border-radius: 4px !important;
+  box-shadow: 0 12px 32px rgba(23, 23, 22, 0.045) !important;
+}
+
+.auth-card,
+.login-card-container,
+.card,
+.content-card,
+.stat-card,
+.data-card,
+.setting-sidebar,
+.tab-content,
+.modal-content {
+  background: var(--white);
+}
+
+.auth-page {
+  background: var(--secondary-color) !important;
+}
+
+.auth-page .auth-card,
+.auth-page .login-card-container {
+  border-left: 3px solid var(--primary-color) !important;
+  padding: clamp(2rem, 5vw, 3.5rem) !important;
+}
+
+.auth-page .brand-logo {
+  border-radius: 2px !important;
+  background: var(--primary-color) !important;
+  box-shadow: none !important;
+  color: #171716 !important;
+}
+
+.auth-page .auth-title {
+  color: var(--neutral-dark) !important;
+  font-size: clamp(1.8rem, 4vw, 2.5rem) !important;
+  font-weight: 300 !important;
+  letter-spacing: -0.06em;
+}
+
+.auth-page .input-wrapper input {
+  border: 1px solid var(--surface-border) !important;
+  border-radius: 3px !important;
+  background: #F1F0EC !important;
+  box-shadow: none !important;
+}
+
+.auth-page .input-wrapper input:focus {
+  border-color: var(--primary-color) !important;
+  background: var(--white) !important;
+}
+
+.auth-page .btn-auth {
+  min-height: 50px;
+  border-radius: 999px !important;
+}
+
+.admin-login-wrapper,
+.instructor-login-wrapper {
+  background-color: var(--secondary-color) !important;
+  background-image:
+    radial-gradient(circle at 8% 15%, rgba(196, 164, 108, 0.1), transparent 35%),
+    radial-gradient(circle at 92% 85%, rgba(23, 23, 22, 0.035), transparent 38%) !important;
+}
+
+.login-card-container .brand-logo {
+  background: none !important;
+  color: var(--primary-hover) !important;
+  -webkit-text-fill-color: var(--primary-hover) !important;
+  font-family: var(--font-heading) !important;
+  font-weight: 500 !important;
+}
+
+.admin-login-wrapper .form-input,
+.instructor-login-wrapper .form-input {
+  border: 1px solid var(--surface-border) !important;
+  border-radius: 3px !important;
+  background: #F1F0EC !important;
+}
+
+.admin-login-wrapper .form-input:focus,
+.instructor-login-wrapper .form-input:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 0.18rem rgba(196, 164, 108, 0.16) !important;
+}
+
+.admin-login-wrapper .btn-login-submit,
+.instructor-login-wrapper .btn-login-submit {
+  min-height: 50px;
+  border: 1px solid var(--primary-color) !important;
+  border-radius: 999px !important;
+  background: var(--primary-color) !important;
+  color: #171716 !important;
+  box-shadow: none !important;
+}
+
+.admin-login-wrapper .btn-login-submit:hover:not(:disabled),
+.instructor-login-wrapper .btn-login-submit:hover:not(:disabled) {
+  background: var(--primary-hover) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+.form-control,
+.form-select,
+textarea {
+  border-color: var(--surface-border);
+  border-radius: 3px;
+  background-color: #F7F6F2;
+  color: var(--neutral-dark);
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.18rem rgba(196, 164, 108, 0.16);
+}
+
+.table thead th {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.table > :not(caption) > * > * {
+  border-color: var(--surface-border);
+}
+
+/* Unified Admin Search Box Pill */
+.search-box-pill {
+  background-color: #E8E6DF !important;
+  border: 1px solid var(--surface-border) !important;
+  border-radius: 4px !important;
+  transition: all 0.3s ease !important;
+  height: 42px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.search-box-pill:focus-within {
+  background-color: var(--white) !important;
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 4px 16px rgba(23, 23, 22, 0.08) !important;
+}
+
+.search-input {
+  outline: none !important;
+  font-size: 0.85rem !important;
+  color: var(--neutral-dark) !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.clear-btn {
+  color: #a0aec0 !important;
+  transition: color 0.2s ease !important;
+}
+
+.clear-btn:hover {
+  color: var(--primary-hover) !important;
+}
+
+.route-stage {
+  min-width: 0;
+  transform-style: preserve-3d;
+}
+
+.admin-page-card,
+.course-card,
+.feature-item {
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Global Modal Backdrop (Darkened + Blurred) */
+.modal-backdrop.show {
+  opacity: 1 !important;
+  background-color: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.modal-backdrop-custom {
+  background: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+}
+
